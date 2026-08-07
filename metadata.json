@@ -1,0 +1,6 @@
+{
+  "name": "StudyAI",
+  "description": "AI-powered study assistant by Aayush Sharma – Notes, Summaries, Quizzes, Flashcards, Planner & Exam Prep.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
